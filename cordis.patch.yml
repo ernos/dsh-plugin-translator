@@ -1,0 +1,10 @@
+# The plugin translator: a Host plugin that rewrites a plugin's Chinese text in English.
+# The Python environment that holds `translate-cli` lives next to the plugin checkout.
+- insert:
+    - id: plugin-translator
+      name: '@local/dsh-plugin-translator'
+      config:
+        venvDir: '/home/ubuntu/dsh-plugin-translator/.venv-translate'
+        python: 'python3'
+        autoInstall: true
+        concurrency: 4

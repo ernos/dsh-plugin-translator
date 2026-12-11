@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "插件翻译器",
+    "description": "把插件从中文翻译成英文，改写文件并报告每一处改动。",
+    "detail": "docs/DETAIL.md"
+  }
+}

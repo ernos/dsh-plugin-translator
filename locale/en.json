@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin translator",
+    "description": "Translates a plugin from Chinese into English, rewrites the files and reports every change.",
+    "detail": "docs/DETAIL.md"
+  }
+}
